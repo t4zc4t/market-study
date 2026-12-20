@@ -24,7 +24,7 @@ Check every page you changed against this list before showing it. When a page is
 Text
 - Titles, short labels, bare numbers and one-line notes only. No intro paragraphs, explaining subtitles or method notes on screen, those go in the README.
 - No leftover or placeholder text.
-- Never name, list or credit data sources on screen. The only exception is a credit a licence legally requires, and I decide on that.
+- Never name, list, link or credit data sources on screen, on any page of any site. The only exception is a credit a licence legally requires, and I decide on that.
 - No decorative foreign-language text.
 - Never write the same name twice, like a tag next to its own name.
 
@@ -72,5 +72,5 @@ Market Study runs accounting and governance checks over a sample of listed India
 - It's an educational project and says so. Not investment advice, and no wording that says or hints that a company or person did something wrong, or that could cause distress.
 - Thresholds were written down before any data came in. Don't tune them to the results. The method lives in scope&method.md.
 - The sample is fixed by a seed, the same 24 companies every time.
-- Every number links to the filing behind it, which clashes with the no-sources rule above. Ask me before changing it either way.
+- No source names or filing links on screen, same as every other site.
 - Validation is on Gensol only for now.
